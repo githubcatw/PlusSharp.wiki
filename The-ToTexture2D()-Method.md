@@ -20,14 +20,12 @@ public class ExportCamToPNG : MonoBehaviour {
 	
 	// Update is called once per frame
 	void Update () {
-		if (Input.GetKeyDown(KeyCode.S))
-        {
-            Screenshot();
-        }
+		if (Input.GetKeyDown(KeyCode.S)) {
+        		Screenshot();
+        	}
 	}
 
-    void Screenshot()
-    {
+    void Screenshot() {
         Texture2D temp = cameraTex.ToTexture2D();
         temp.SaveToPNG(Application.persistentDataPath + "/game.png");
     }
