@@ -23,7 +23,10 @@ The PlusSharp repo will be cloned into the `ps` folder.
 
 ### Windows/macOS
 
-1. Install [git-scm](https://git-scm.com/downloads).
+1. Install git from [here](https://git-scm.com/downloads).
+- If you have [GitHub Desktop](https://desktop.github.com/), then you already have git.
 2. Open a command prompt.
 3. Run `git clone https://github.com/githubcatw/PlusSharp.git ps`.
 The PlusSharp repo will be cloned into the `ps` folder.
+
+To check, type `type ps\README.md` (Windows) or `cat ps/README.md` (Linux, macOS)
