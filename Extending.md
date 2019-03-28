@@ -14,17 +14,17 @@ If you can't ask for a feature (e.g. if you want to make extensions for your com
 
 1. Open a terminal.
 2. Run `sudo apt-get install git`.
-- For Fedora, use `dnf install git`.
-- For Arch, use `pacman -S git`.
-- For OpenSUSE, use `zypper install git`.
+- For Fedora, use `sudo dnf install git`.
+- For Arch, use `sudo pacman -S git`.
+- For OpenSUSE, use `sudo zypper install git`.
 - Some distros have it built in. To check, type `git --version`. 
 3. Run `git clone https://github.com/githubcatw/PlusSharp.git ps`.
 The PlusSharp repo will be cloned into the `ps` folder.
 
 ### Windows/macOS
 
-1. Install git from [here](https://git-scm.com/downloads).
-- If you have [GitHub Desktop](https://desktop.github.com/), then you already have git.
+1. Install Git from [here](https://git-scm.com/downloads).
+- If you have [GitHub Desktop](https://desktop.github.com/), then you already have Git.
 2. Open a command prompt.
 3. Run `git clone https://github.com/githubcatw/PlusSharp.git ps`.
 The PlusSharp repo will be cloned into the `ps` folder.
