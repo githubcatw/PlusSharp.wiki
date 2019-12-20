@@ -12,6 +12,9 @@ GameObject[] children = someObject.GetAllChildren();
 ```
 
 ## It is not one script
+
+_**Update: PlusSharp 1.5 introduces PSMicro, which is the entire PS code compressed into 1 script. The info below only applies for PS 1.4.2 and lower.**_
+
 NE can be imported by just downloading one script and placing it into Assets.
 
 On the other hand, PS can only be imported by installing the Unity package.
