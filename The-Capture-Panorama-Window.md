@@ -15,3 +15,5 @@ Then, select a camera to capture from.
 The panorama will be saved in the path you provided.
 
 ![A panorama taken with the tool](https://github.com/githubcatw/PlusSharp/blob/master/images/360.png?raw=true)
+
+[Panorama demo](https://kuula.co/post/79z7F)
